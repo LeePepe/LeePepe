@@ -1,14 +1,15 @@
 # Public daily activity
 
-Snapshot: 2026-12-03T05:12:46Z · Generation 57438b53424cb6aebc4087d00a627cb1f8dc70dde20a210be8f2acdd99e26d00 · [Interactive notebook](https://leepepe.github.io/LeePepe/)
+Snapshot: 2026-12-04T06:03:39Z · Generation 71fea38317d253d8378afcaf607939e2421e21cb1f879978ac2587752fa5f083 · [Interactive notebook](https://leepepe.github.io/LeePepe/)
 
 UTC commit author dates / PR creation dates. PR states are current states of each creation-date cohort, not merge events on that day. Commits are globally deduplicated; a repository filter can include shared SHAs, but the all-repository total counts them once.
 
 | UTC date | Human commits | Agent commits | Human PRs opened | Agent PRs opened | Merged | Open | Closed unmerged |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-03 | 0 | 7 | 0 | 7 | 7 | 0 | 0 |
-| 2026-12-02 | 0 | 11 | 1 | 11 | 11 | 1 | 0 |
-| 2026-12-01 | 0 | 4 | 0 | 4 | 4 | 0 | 0 |
+| 2026-12-04 | 0 | 11 | 2 | 10 | 10 | 2 | 0 |
+| 2026-12-03 | 0 | 28 | 0 | 29 | 29 | 0 | 0 |
+| 2026-12-02 | 0 | 11 | 0 | 12 | 12 | 0 | 0 |
+| 2026-12-01 | 0 | 5 | 0 | 4 | 4 | 0 | 0 |
 | 2026-11-30 | 0 | 21 | 0 | 20 | 20 | 0 | 0 |
 | 2026-11-29 | 0 | 11 | 0 | 11 | 11 | 0 | 0 |
 | 2026-11-28 | 0 | 38 | 0 | 21 | 21 | 0 | 0 |
@@ -370,4 +371,3 @@ UTC commit author dates / PR creation dates. PR states are current states of eac
 | 2025-12-07 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2025-12-04 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
