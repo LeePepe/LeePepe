@@ -37,13 +37,13 @@ Human and agent activity, side by side. **[Explore days, repositories & pull req
 <a href="https://leepepe.github.io/LeePepe/">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-activity-mobile.svg">
-  <img src="assets/profile-activity.svg" width="1000" alt="Public activity: 120 commits and 118 PRs opened in 7 days; 823 commits and 506 PRs opened in 30 days. Open the activity notebook for daily details.">
+  <img src="assets/profile-activity.svg" width="1000" alt="Public activity: 123 commits and 121 PRs opened in 7 days; 826 commits and 509 PRs opened in 30 days. Open the activity notebook for daily details.">
 </picture>
 </a>
 
-**Last 7 days:** 120 commits, 118 PRs opened · **Last 30 days:** 823 commits, 506 PRs opened<br>
-**365 days:** 1,341 human + 1,332 agent commits<br>
-<sub>Updated 2026-12-05 14:28:26 UTC · 35 public repositories · Snapshot 88f7782b82a5 · Refreshed hourly; scan and image-cache delays are possible.</sub>
+**Last 7 days:** 123 commits, 121 PRs opened · **Last 30 days:** 826 commits, 509 PRs opened<br>
+**365 days:** 1,341 human + 1,335 agent commits<br>
+<sub>Updated 2026-12-05 22:21:35 UTC · 35 public repositories · Snapshot 90f5d46b5753 · Refreshed hourly; scan and image-cache delays are possible.</sub>
 
 <details>
 <summary>Counting notes & year-to-date / all-time totals</summary>
@@ -53,16 +53,16 @@ Human and agent activity, side by side. **[Explore days, repositories & pull req
 | Author | Commits | Lines added | Lines deleted | Lines changed |
 |:--|--:|--:|--:|--:|
 | Human | 1,341 | +649,942 | −124,771 | 774,713 |
-| Agent | 1,332 | +861,086 | −478,597 | 1,339,683 |
-| Combined | 2,673 | +1,511,028 | −603,368 | 2,114,396 |
+| Agent | 1,335 | +864,032 | −479,949 | 1,343,981 |
+| Combined | 2,676 | +1,513,974 | −604,720 | 2,118,694 |
 
 **All time**
 
 | Author | Commits | Lines added | Lines deleted | Lines changed |
 |:--|--:|--:|--:|--:|
 | Human | 1,445 | +684,687 | −126,810 | 811,497 |
-| Agent | 1,332 | +861,086 | −478,597 | 1,339,683 |
-| Combined | 2,777 | +1,545,773 | −605,407 | 2,151,180 |
+| Agent | 1,335 | +864,032 | −479,949 | 1,343,981 |
+| Combined | 2,780 | +1,548,719 | −606,759 | 2,155,478 |
 
 Owner-owned public, non-fork repositories, including archives. Human = LeePepe; Agent = leepepe-agent[bot]. Other authors and automation are excluded. Unique non-merge default-branch commits use UTC author dates; PRs use UTC creation dates. Merged/open/closed-unmerged figures describe the PR creation-date cohort's current states, not period merge events. Future dates are excluded.
 
