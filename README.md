@@ -43,7 +43,7 @@ Human and agent activity, side by side. **[Explore days, repositories & pull req
 
 **Last 7 days:** 14 commits, 11 PRs opened · **Last 30 days:** 95 commits, 96 PRs opened<br>
 **365 days:** 1,078 human + 759 agent commits<br>
-<sub>Updated 2026-12-30 01:55:13 UTC · 31 public repositories · Snapshot d61e926206d8 · Refreshed hourly; scan and image-cache delays are possible.</sub>
+<sub>Updated 2026-12-30 09:30:35 UTC · 31 public repositories · Snapshot fe0861a9ef91 · Refreshed hourly; scan and image-cache delays are possible.</sub>
 
 <details>
 <summary>Counting notes & year-to-date / all-time totals</summary>
