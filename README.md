@@ -37,13 +37,13 @@ Human and agent activity, side by side. **[Explore days, repositories & pull req
 <a href="https://leepepe.github.io/LeePepe/">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-activity-mobile.svg">
-  <img src="assets/profile-activity.svg" width="1000" alt="Public activity: 14 commits and 11 PRs opened in 7 days; 95 commits and 96 PRs opened in 30 days. Open the activity notebook for daily details.">
+  <img src="assets/profile-activity.svg" width="1000" alt="Public activity: 14 commits and 11 PRs opened in 7 days; 93 commits and 95 PRs opened in 30 days. Open the activity notebook for daily details.">
 </picture>
 </a>
 
-**Last 7 days:** 14 commits, 11 PRs opened · **Last 30 days:** 95 commits, 96 PRs opened<br>
+**Last 7 days:** 14 commits, 11 PRs opened · **Last 30 days:** 93 commits, 95 PRs opened<br>
 **365 days:** 1,078 human + 759 agent commits<br>
-<sub>Updated 2026-12-30 23:44:33 UTC · 31 public repositories · Snapshot ef57066f8938 · Refreshed hourly; scan and image-cache delays are possible.</sub>
+<sub>Updated 2026-12-31 06:46:04 UTC · 31 public repositories · Snapshot ea8515d2dc7d · Refreshed hourly; scan and image-cache delays are possible.</sub>
 
 <details>
 <summary>Counting notes & year-to-date / all-time totals</summary>
